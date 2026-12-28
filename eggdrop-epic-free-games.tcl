@@ -18,7 +18,7 @@ namespace eval ::epic {
     proc announce { args } {
 
         foreach channel_item [channels] {
-            if {[channel get $channel_item matti]} {
+            if {[channel get $channel_item epicfreegames]} {
                 lappend channel_list $channel_item
             }
         }
@@ -51,5 +51,5 @@ namespace eval ::epic {
         }
     }
 
-    putlog "epic-free-games.tcl $epicVersion loaded!"
+    putlog "eggdrop-epic-free-games.tcl $epicVersion loaded!"
 }
