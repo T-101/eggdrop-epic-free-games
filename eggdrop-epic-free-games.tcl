@@ -90,7 +90,7 @@ namespace eval ::epic {
             foreach chan $targets {
                 if {[validchan $chan] && [channel get $chan epicfreegames]} {
                     foreach title $titles {
-                        putquick "NOTICE $chan :$title - $storeUrl"
+                        putquick "NOTICE $chan :\[EPIC WEEKLY GAME\] $title • $storeUrl"
                     }
                 }
             }
