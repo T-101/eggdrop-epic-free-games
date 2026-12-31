@@ -16,7 +16,7 @@ namespace eval ::epic {
     variable pendingChannels {}
     variable response ""
 
-    bind cron - "0 19 * * 2" ::epic::scheduled
+    bind cron - "0 19 * * 4" ::epic::scheduled
     bind pub - !epic ::epic::requested
 
     proc scheduled {minute hour day month weekday} {
